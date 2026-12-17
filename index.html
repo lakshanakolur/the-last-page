@@ -12,51 +12,79 @@
 </head>
 <body>
 
-  <nav class="menu">
-    <a href="#about">About</a>
-    <a href="#reviews">Reviews</a>
-  </nav>
-
-  <header class="hero">
-    <div class="hero-box">
-      <h1 class="site-title">The Last Page</h1>
-      <p class="tagline">just an ordinary girl who talks too much</p>
-      <p class="credit">by lakshana kolur</p>
-    </div>
+  <header class="bar">
+    <a class="id" href="index.html">
+      <span class="sn">The Last Page</span>
+      <span class="by">by lakshana kolur</span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
   </header>
 
+  <section class="hero">
+    <div class="title-box">
+      <h1>The Last Page</h1>
+      <p class="tagline">just an ordinary girl who talks too much</p>
+    </div>
+  </section>
+
   <main>
-    <section id="about">
+    <section id="about" class="panel">
       <h2>About</h2>
-      <!-- Replace the line below with your own words. -->
+      <!-- EDIT YOUR ABOUT TEXT HERE. Replace the line below with your own words.
+           For a new paragraph, add another <p> ... </p> line. -->
       <p class="placeholder">Write your short introduction here, in your own words.</p>
     </section>
 
-    <section id="reviews">
+    <div class="gap"></div>
+
+    <section id="reviews" class="panel">
       <h2>Reviews</h2>
-      <ul class="reviews">
+      <ul class="list">
+
+        <!-- TO ADD A NEW REVIEW: copy one whole <li> ... </li> block below,
+             paste it at the TOP of this list (newest first), and change the
+             link, the cover file name, the title, the author and the date. -->
+
         <li>
-          <a href="reviews/chicken-sisters.html">
-            <span class="book">Chicken Sisters</span>
-            <span class="meta">KJ Dell'Antonia · March 14, 2021</span>
+          <a class="row" href="reviews/chicken-sisters.html">
+            <img class="cover" src="images/covers/chicken-sisters.jpg" alt="Cover of The Chicken Sisters">
+            <span>
+              <span class="book">The Chicken Sisters</span>
+              <span class="who">KJ Dell'Antonia</span>
+              <span class="when">March 14, 2021</span>
+            </span>
           </a>
         </li>
+
         <li>
-          <a href="reviews/seven-husbands.html">
-            <span class="book">The Seven Husbands of Evelyn Hugo</span>
-            <span class="meta">Taylor Jenkins Reid · August 12, 2020</span>
+          <a class="row" href="reviews/seven-husbands.html">
+            <img class="cover" src="images/covers/seven-husbands.jpg" alt="Cover of The Seven Husbands of Evelyn Hugo">
+            <span>
+              <span class="book">The Seven Husbands of Evelyn Hugo</span>
+              <span class="who">Taylor Jenkins Reid</span>
+              <span class="when">August 12, 2020</span>
+            </span>
           </a>
         </li>
+
         <li>
-          <a href="reviews/conviction.html">
-            <span class="book">Conviction</span>
-            <span class="meta">Denise Mina · July 2, 2020</span>
+          <a class="row" href="reviews/conviction.html">
+            <img class="cover" src="images/covers/conviction.jpg" alt="Cover of Conviction">
+            <span>
+              <span class="book">Conviction</span>
+              <span class="who">Denise Mina</span>
+              <span class="when">July 2, 2020</span>
+            </span>
           </a>
         </li>
+
       </ul>
     </section>
-    <div class="end"></div>
   </main>
 
+  <div class="end"></div>
 </body>
 </html>
