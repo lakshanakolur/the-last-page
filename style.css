@@ -1,0 +1,120 @@
+/* The Last Page
+   Font: Jost Light, a free font close to Brandon Grotesque Light.
+   Change the colours or the font in the block below. */
+
+:root {
+  --ivory: #FFFBF2;
+  --ink: #3B2C20;
+  --ink-soft: #7A6652;
+  --sage-deep: #4F6E55;
+  --terra: #B8663C;
+  --line: #E3D8C2;
+  --font: "Jost", "Brandon Grotesque", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink);
+  background: #3a2a1c url("images/background.jpg") center / cover fixed no-repeat;
+}
+
+/* A light wash over the photo, fixed in place while the page scrolls */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(255, 251, 242, 0.14);
+}
+
+a { color: inherit; }
+
+/* Header: one strip across the top that stays while you scroll */
+.bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2.2rem;
+  background: rgba(255, 251, 242, 0.95);
+  border-bottom: 1px solid var(--line);
+}
+.id { text-decoration: none; text-align: left; }
+.sn { display: block; color: var(--sage-deep); font-size: 15px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; line-height: 1.35; }
+.by { display: block; color: var(--ink-soft); font-size: 13px; line-height: 1.35; }
+.bar nav { display: flex; gap: 2rem; }
+.bar nav a { text-decoration: none; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400; }
+.bar nav a:hover { color: var(--terra); }
+
+/* Title band across the full width */
+.hero { min-height: min(78vh, 640px); display: flex; align-items: center; padding: 6rem 0 2rem; }
+.title-box {
+  width: 100%;
+  padding: 2.8rem 1.5rem;
+  text-align: center;
+  background: rgba(255, 251, 242, 0.93);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.title-box h1 { margin: 0; color: var(--sage-deep); font-weight: 300; font-size: clamp(28px, 5.6vw, 64px); letter-spacing: 0.18em; text-transform: uppercase; line-height: 1.2; }
+.tagline { margin: 1rem 0 0; color: var(--ink-soft); font-size: clamp(18px, 2.4vw, 22px); }
+
+/* Sections */
+main { width: min(760px, 92vw); margin: 0 auto; padding-top: 3.5rem; }
+.panel { padding: 2.4rem 3.2rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); }
+h2 { margin: 0 0 1.3rem; color: var(--sage-deep); font-weight: 300; font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; }
+.gap { height: 5.5rem; }
+.end { height: 7rem; }
+
+/* Review list: cover on the left, details on the right */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { border-top: 1px solid var(--line); }
+.list li:last-child { border-bottom: 1px solid var(--line); }
+.row { display: flex; gap: 1.6rem; align-items: stretch; padding: 1.4rem 0.2rem; text-decoration: none; }
+.row:hover .book { color: var(--terra); }
+/* title and author in the middle, date at the far right, level with the bottom of the cover */
+.row > span { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.row .who { margin-bottom: 0; }
+.row .when { position: absolute; right: 0; bottom: 0; line-height: 1; }
+.cover { flex: 0 0 auto; width: 96px; aspect-ratio: 2 / 3; object-fit: cover; display: block; box-shadow: 0 0 0 1px rgba(59, 44, 32, 0.18); }
+.book { display: block; color: var(--sage-deep); font-size: 26px; line-height: 1.25; font-weight: 400; transition: color 0.2s; }
+.who { display: block; font-size: 15px; margin-bottom: 1.1rem; }
+.when { display: block; font-size: 14px; color: var(--terra); letter-spacing: 0.04em; }
+
+/* A single review page */
+.rv-wrap { width: min(980px, 94vw); margin: 0 auto; padding: 6.5rem 0 0; }
+.back { display: inline-block; margin-bottom: 1rem; padding: 0.3rem 0.9rem; background: rgba(255, 251, 242, 0.94); text-decoration: none; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400; }
+.back:hover { color: var(--terra); }
+.rv-head { display: flex; gap: 2rem; align-items: flex-end; padding: 2.2rem 3.2rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); border-bottom: none; }
+.rv-head .cover { width: 150px; }
+.rv-head h1 { margin: 0 0 0.4rem; color: var(--sage-deep); font-weight: 300; font-size: clamp(26px, 4.4vw, 40px); line-height: 1.2; }
+.rv-text { padding: 1rem 2.6rem 3rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); }
+.rv-text p { margin: 0 0 1.3rem; font-weight: 300; font-size: 18px; line-height: 1.8; color: var(--ink); }
+.placeholder { color: var(--ink-soft); }
+
+/* Review text: opening paragraph, quotes and sub-headings */
+.rv-text p.lead { font-size: 25px; line-height: 1.6; margin-bottom: 2rem; color: var(--terracotta); }
+.rv-text blockquote { margin: 1.8rem 0; padding: 0.2rem 0 0.2rem 1.5rem; border-left: 4px solid var(--sage-deep); font-style: italic; font-size: 20px; line-height: 1.7; color: var(--ink); }
+.rv-text h3 { margin: 2.4rem 0 0.9rem; color: var(--sage-deep); font-size: 22px; font-weight: 700; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.rv-text h3 strong { font-weight: 700; }
+.rv-text em { font-style: italic; }
+
+@media (max-width: 560px) {
+  .row .when { position: static; margin-top: 0.4rem; line-height: 1.4; }
+  .bar { padding: 0.7rem 1rem; }
+  .bar nav { gap: 1rem; }
+  .panel, .rv-head, .rv-text { padding-left: 1.4rem; padding-right: 1.4rem; }
+  .rv-head { flex-direction: column; align-items: flex-start; }
+  .cover { width: 78px; }
+  .rv-head .cover { width: 110px; }
+}
