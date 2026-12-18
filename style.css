@@ -92,15 +92,22 @@ h2 { margin: 0 0 1.3rem; color: var(--sage-deep); font-weight: 300; font-size: 1
 .when { display: block; font-size: 14px; color: var(--terra); letter-spacing: 0.04em; }
 
 /* A single review page */
-.rv-wrap { width: min(760px, 92vw); margin: 0 auto; padding: 6.5rem 0 0; }
+.rv-wrap { width: min(980px, 94vw); margin: 0 auto; padding: 6.5rem 0 0; }
 .back { display: inline-block; margin-bottom: 1rem; padding: 0.3rem 0.9rem; background: rgba(255, 251, 242, 0.94); text-decoration: none; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 400; }
 .back:hover { color: var(--terra); }
 .rv-head { display: flex; gap: 2rem; align-items: flex-end; padding: 2.2rem 3.2rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); border-bottom: none; }
 .rv-head .cover { width: 150px; }
 .rv-head h1 { margin: 0 0 0.4rem; color: var(--sage-deep); font-weight: 300; font-size: clamp(26px, 4.4vw, 40px); line-height: 1.2; }
-.rv-text { padding: 1rem 3.2rem 3rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); }
-.rv-text p { margin: 0 0 1.3rem; }
-.placeholder { color: var(--ink-soft); font-style: italic; }
+.rv-text { padding: 1rem 2.6rem 3rem; background: rgba(255, 251, 242, 0.94); border: 1px solid var(--line); }
+.rv-text p { margin: 0 0 1.3rem; font-weight: 300; font-size: 18px; line-height: 1.8; color: var(--ink); }
+.placeholder { color: var(--ink-soft); }
+
+/* Review text: opening paragraph, quotes and sub-headings */
+.rv-text p.lead { font-size: 25px; line-height: 1.6; margin-bottom: 2rem; color: var(--terracotta); }
+.rv-text blockquote { margin: 1.8rem 0; padding: 0.2rem 0 0.2rem 1.5rem; border-left: 4px solid var(--sage-deep); font-style: italic; font-size: 20px; line-height: 1.7; color: var(--ink); }
+.rv-text h3 { margin: 2.4rem 0 0.9rem; color: var(--sage-deep); font-size: 22px; font-weight: 700; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.rv-text h3 strong { font-weight: 700; }
+.rv-text em { font-style: italic; }
 
 @media (max-width: 560px) {
   .row .when { position: static; margin-top: 0.4rem; line-height: 1.4; }
